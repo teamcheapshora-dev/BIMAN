@@ -1,0 +1,6 @@
+{
+  "name": "BIMAN Ledger",
+  "description": "A simple, fast, mobile-friendly ledger application to track customer receivables and transactions synced from a Google Sheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

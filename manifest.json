@@ -1,0 +1,18 @@
+{
+  "short_name": "BIMAN",
+  "name": "BIMAN Ledger",
+  "description": "Simple and fast mobile ledger to track customer receivables.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%232563eb%22/><path d=%22M25 50 L45 30 L55 30 L45 50 L75 50 L80 43 L85 43 L81 50 L85 57 L80 57 L75 50 L45 50 L35 70 L30 70 L35 50 Z%22 fill=%22white%22/></svg>",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#2563eb",
+  "theme_color": "#2563eb",
+  "display": "standalone",
+  "orientation": "portrait"
+}
